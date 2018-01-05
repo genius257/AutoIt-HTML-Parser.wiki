@@ -27,7 +27,7 @@ $sHTML | The HTML | String
 ### **Example**
 
 ```
-;_HTMLParser Function Demo
+;_HTMLParser_GetElementsByTagName Function Demo
 #include <HTMLParser.au3>
 
 $sHTML = "<!DOCTYPE html><html><head><title>Demo page</title></head></head><body>Visit <a href="https://github.com/genius257/">genius257</a> on GitHub</body></html>"
