@@ -1,7 +1,7 @@
 ### **Syntax**
 
 ```
-TokenListList _HTMLParser_Element_GetText(
+Array _HTMLParser_Element_GetText(
     STRING         $pItem,
     POINTER        $sHTML,
     OPTIONAL BOOL  $strtrim=True
