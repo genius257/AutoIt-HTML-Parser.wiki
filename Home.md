@@ -1,16 +1,16 @@
 ## Getting started
 * Example
 ## Structures
-* $tagTokenListToken
-* $tagTokenListList
+* [$tagTokenListList](../$tagTokenListList-Structure)
+* [$tagTokenListToken](../$tagTokenListToken-structure)
 ## Enumerators
 * Types
 ## Functions
-* _HTMLParser
-* _HTMLParser_GetElementByID
-* _HTMLParser_GetElementsByClassName
-* _HTMLParser_GetElementsByTagName
-* _HTMLParser_Element_GetText
+* [_HTMLParser](../_HTMLParser-Function)
+* [_HTMLParser_GetElementByID](../_HTMLParser_GetElementByID-Function)
+* [_HTMLParser_GetElementsByClassName](../_HTMLParser_GetElementsByClassName-Function)
+* [_HTMLParser_GetElementsByTagName](../_HTMLParser_GetElementsByTagName-Function)
+* [_HTMLParser_Element_GetText](../_HTMLParser_Element_GetText-Function)
 * _HTMLParser_Element_GetAttribute
 * _HTMLParser_Element_GetParent
 * _HTMLParser_Element_GetChildren
