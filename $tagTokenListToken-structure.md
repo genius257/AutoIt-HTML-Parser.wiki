@@ -12,11 +12,11 @@ TokenListToken Structure {
 
 **Next**
 
-> Points to the next TokenListToken Structure
+> Points to the next [TokenListToken Structure](./$tagTokenListToken-structure)
 
 **Type**
 
-> Type identifier
+> [Type identifier](./Type-Enumerator)
 
 **Start**
 
