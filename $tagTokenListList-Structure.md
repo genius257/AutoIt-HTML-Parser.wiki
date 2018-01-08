@@ -9,8 +9,8 @@ TokenListList Structure {
 
 **First**
 
-> Points to the first TokenListToken Structure
+> Points to the first [TokenListToken Structure](./$tagTokenListToken-structure)
 
 **Last**
 
-> Points to the last TokenListToken Structure
+> Points to the last [TokenListToken Structure](./$tagTokenListToken-structure)
