@@ -1,7 +1,7 @@
 ### **Syntax**
 
 ```
-TokenListToken _HTMLParser_GetFirstStartTag(
+TokenListToken* _HTMLParser_GetFirstStartTag(
     POINTER $pItem,
     STRING  $sHTML
 )
