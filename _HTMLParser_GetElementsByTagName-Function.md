@@ -1,7 +1,7 @@
 ### **Syntax**
 
 ```
-TokenListList _HTMLParser_GetElementsByTagName(
+Array<TokenListToken*> _HTMLParser_GetElementsByTagName(
     STRING  $sTagName,
     POINTER $pItem,
     STRING  $sHTML
