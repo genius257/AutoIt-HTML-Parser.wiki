@@ -17,7 +17,7 @@ Returns found start tags with tag names matching $sTagName within $pItem
 Name | Description | Type
 --- | --- | ---
 $sTagName | Tag name string | String
-$pItem | TokenListToken structure pointer | Pointer
+$pItem | [TokenListToken structure](./$tagTokenListToken-Structure) pointer | Pointer
 $sHTML | The HTML | String
 
 ### **Remarks**
